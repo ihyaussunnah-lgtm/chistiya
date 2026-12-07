@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chistiya Glass and Aluminium</title>
+<meta name="claude:search" content="Website for an aluminium and glass fabrication business making modular kitchens, wardrobes, lofts, glass office cabins, doors and shop counters. Visitors switch between English, Gujarati and Hindi, browse a filterable photo gallery, compare finishes and send a quote request through WhatsApp. Teal and graphite design with framed photos, like a local tradesman's portfolio site.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=Hind+Vadodara:wght@400;600;700&family=Hind:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: proud local craftsman, plain and confident, three languages
+   IDEA: the page is built like his work, every photo set in a graphite aluminium frame with a glass glint and a brass handle
+   PICTURE: his own teal kitchen, framed large, with a wardrobe frame overlapping
+   COLOUR and TYPE: Chistiya teal leads, graphite frames, aqua glass, one brass accent; Archivo wide for headings, Hind Vadodara and Hind for Gujarati and Hindi
+   LAYOUT: full width teal and graphite bands, content to 1200px, stacks to one column under 600px */
+:root{color-scheme:light dark;--bg:light-dark(#F3F8F7,#101719);--card:light-dark(#fff,#182225);--ink:light-dark(#1B2326,#E9F2F0);--soft:light-dark(#53625F,#A6B8B4);--teal:#2E9A93;--tealD:light-dark(#1F7A74,#5CC2BA);--aqua:light-dark(#CDEBE7,#1E3B3A);--frame:light-dark(#1B2326,#0A0F10);--brass:#C8A048;--line:light-dark(#D8E5E2,#26343A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hind Vadodara","Hind",system-ui,sans-serif;overflow-x:clip}
+html[lang=hi] body{font-family:"Hind",system-ui,sans-serif}
+h1,h2,h3{font-family:Archivo,"Hind Vadodara",sans-serif;font-stretch:112%;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em}
+html[lang=gu] :is(h1,h2,h3){font-family:"Hind Vadodara",sans-serif;font-stretch:100%;line-height:1.25;letter-spacing:0}
+html[lang=hi] :is(h1,h2,h3){font-family:"Hind",sans-serif;font-stretch:100%;line-height:1.25;letter-spacing:0}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:20px}
+p{margin:0}a{color:inherit}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}.wrap{max-width:1200px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 20px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px;font-family:inherit}
+.btn svg{width:22px;height:22px;flex:none}
+.wa{background:var(--teal);color:#fff}.wa:hover{background:#25857f}
+.ghost{border-color:currentColor;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.lede{font-size:18px;color:var(--soft);max-width:60ch;margin-top:14px}
+.ico{width:44px;height:44px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-kitchen" viewBox="0 0 48 48"><path d="M6 20h36v22H6z"/><path d="M4 20h40"/><path d="M18 20v22M30 20v22M30 31h12"/><path d="M11 25h3M22 25h3M35 25h3M35 36h3"/><path d="M12 14h8M28 14h8"/><path d="M14 14v-3h4v3M30 14v-3h4v3"/></symbol>
+ <symbol id="i-wardrobe" viewBox="0 0 48 48"><path d="M8 4h32v40H8z"/><path d="M8 13h32M24 13v31"/><path d="M16 4v9M32 4v9"/><path d="M20.5 22v12M27.5 22v12"/><path d="M8 44v2M40 44v2"/></symbol>
+ <symbol id="i-loft" viewBox="0 0 48 48"><path d="M3 6h42"/><path d="M5 9h38v16H5z"/><path d="M14.5 9v16M24 9v16M33.5 9v16"/><path d="M5 17h9.5"/><path d="M11 21h1M21 21h1M30 21h1M40 21h1"/><path d="M5 31h38M8 31v11M40 31v11"/></symbol>
+ <symbol id="i-cabin" viewBox="0 0 48 48"><path d="M4 6h40v38H4z"/><path d="M18 6v38M30 6v38M18 14h12"/><path d="M27 26v8"/><path d="M8 18l6-6M8 26l6-6M34 18l6-6"/></symbol>
+ <symbol id="i-door" viewBox="0 0 48 48"><path d="M12 4h24v40H12z"/><path d="M12 12h24"/><path d="M15 6.5l3 3 3-3 3 3 3-3 3 3 3-3"/><path d="M15 15h18v12H15zM15 30h18v12H15z"/><path d="M15 28.5h18"/><path d="M14 22v4"/></symbol>
+ <symbol id="i-counter" viewBox="0 0 48 48"><path d="M6 6h36v36H6z"/><path d="M6 18h36M6 30h36"/><path d="M10 14l4-4M10 26l4-4"/><path d="M4 42h40"/><path d="M24 6v36"/></symbol>
+ <symbol id="i-bug" viewBox="0 0 48 48"><ellipse cx="24" cy="27" rx="7" ry="10"/><circle cx="24" cy="13" r="4"/><path d="M17 22l-7-4M17 28h-8M17 33l-7 5M31 22l7-4M31 28h8M31 33l7 5"/><path d="M6 42L42 6"/></symbol>
+ <symbol id="i-drop" viewBox="0 0 48 48"><path d="M24 5c7 10 12 16 12 23a12 12 0 0 1-24 0c0-7 5-13 12-23z"/><path d="M19 29a5 5 0 0 0 5 5"/></symbol>
+ <symbol id="i-wipe" viewBox="0 0 48 48"><path d="M6 32h36v10H6z"/><path d="M14 32V20l10-6 10 6v12"/><path d="M20 26h8"/><path d="M38 8l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></symbol>
+ <symbol id="i-years" viewBox="0 0 48 48"><path d="M8 8h32v32H8z"/><path d="M14 14h20v20H14z"/><path d="M8 8l6 6M40 8l-6 6M8 40l6-6M40 40l-6-6"/><path d="M20 24l3 3 6-6"/></symbol>
+ <symbol id="i-chat" viewBox="0 0 48 48"><path d="M24 5a19 19 0 0 0-16.4 28.6L5 43l9.7-2.5A19 19 0 1 0 24 5z"/><path d="M17 16c-1 0-2 1-2 3 0 6 7 13 13 13 2 0 3-1 3-2l-.5-2.5-4-1.5-2 2c-2.5-1-4.5-3-5.5-5.5l2-2-1.5-4z"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 48 48"><path d="M14 4h20v40H14z"/><path d="M21 9h6M22 39h4"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 48 48"><path d="M24 44S10 29 10 19a14 14 0 0 1 28 0c0 10-14 25-14 25z"/><path d="M19 14h10v10H19z"/></symbol>
+ <symbol id="i-camera" viewBox="0 0 48 48"><path d="M8 8h32v32H8z"/><circle cx="24" cy="24" r="7"/><path d="M33 14h1"/></symbol>
+</svg>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap;max-width:1300px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand svg{width:40px;height:40px}
+.brand b{font:800 21px/1 Archivo,sans-serif;font-stretch:115%;letter-spacing:.02em;display:block}
+.brand small{display:block;font:600 10.5px/1.4 Archivo,sans-serif;letter-spacing:.2em;color:var(--tealD);margin-top:3px}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
+.nav a:hover{background:var(--aqua)}
+.lang{display:flex;border:2px solid var(--line);border-radius:10px;overflow:hidden}
+.lang button{border:0;background:none;color:inherit;font:600 15px/1 "Hind Vadodara","Hind",sans-serif;padding:0 12px;min-height:40px;min-width:44px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:900px){.nav{display:none}}
+@media(max-width:600px){.top .wrap{gap:8px;flex-wrap:nowrap}.brand b{font-size:17px}.brand svg{width:34px;height:34px}.lang button{min-width:40px;padding:0 7px}.brand small{display:none}.top .btn span{display:none}.top .btn{padding:10px 12px}}
+</style>
+<header class="top"><div class="wrap">
+ <a class="brand" href="#home" aria-label="Chistiya Glass and Aluminium, home">
+  <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M84 34V16H16V84H84V66" fill="none" stroke="currentColor" stroke-width="11" stroke-linejoin="round"/><rect x="31" y="31" width="38" height="38" rx="2" fill="#2E9A93"/><path d="M31 58 58 31h7L31 65z" fill="#fff" opacity=".55"/><rect x="78.5" y="40" width="11" height="20" rx="3" fill="#C8A048"/></svg>
+  <span><b>CHISTIYA</b><small>GLASS &amp; ALUMINIUM</small></span>
+ </a>
+ <nav class="nav" aria-label="Main">
+  <a href="#services" data-i="nServices">Services</a><a href="#work" data-i="nWork">Our work</a><a href="#finishes" data-i="nFinish">Finishes</a><a href="#process" data-i="nProcess">How it works</a>
+ </nav>
+ <div class="lang" role="group" aria-label="Language">
+  <button data-l="en" aria-pressed="true">EN</button><button data-l="gu" aria-pressed="false">ગુજ</button><button data-l="hi" aria-pressed="false">हिं</button>
+ </div>
+ <a class="btn wa waLink" href="https://wa.me/919265100143"><svg class="ico" style="stroke-width:3"><use href="#i-chat"/></svg><span>WhatsApp</span></a>
+</div></header>
+
+<style>
+.hero{padding-bottom:clamp(30px,4vw,56px)}
+.stage::before{content:"";position:absolute;left:12%;right:0;top:22%;bottom:0;background:var(--teal);border-radius:14px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(34px,5.2vw,58px)}
+.hero h1 em{font-style:normal;color:var(--tealD)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:26px;padding:0;list-style:none;font-weight:600;font-size:15px}
+.chips li{display:flex;align-items:center;gap:8px}
+.chips li::before{content:"";width:12px;height:12px;border:3px solid var(--teal);border-radius:2px}
+.stage{position:relative;padding:0 0 clamp(40px,6vw,70px) 0;aspect-ratio:1.18}
+.frame{position:absolute;background:var(--frame);padding:clamp(8px,1.2vw,14px);border-radius:6px;box-shadow:0 30px 50px -20px #0b2a2866,inset 0 1px 0 #ffffff26}
+.frame img{display:block;width:100%;height:100%;object-fit:cover;border-radius:2px}
+.frame::after{content:"";position:absolute;inset:clamp(8px,1.2vw,14px);background:linear-gradient(120deg,transparent 0 38%,#ffffff2e 38% 44%,transparent 44% 47%,#ffffff1c 47% 49%,transparent 49%);pointer-events:none}
+.frame i{position:absolute;right:-7px;top:42%;width:12px;height:16%;background:var(--brass);border-radius:4px;box-shadow:inset 0 2px 0 #ffffff55}
+.f1{left:0;top:0;width:84%;height:78%}
+.f2{right:0;bottom:0;width:36%;height:62%}
+.f2 i{left:-7px;right:auto}
+.tag{position:absolute;left:3%;bottom:4%;background:var(--bg);color:var(--ink);font-weight:700;font-size:14px;padding:8px 14px;border-radius:8px;box-shadow:0 8px 20px -8px #0005}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band hero" id="home"><div class="wrap">
+ <div>
+  <h1 data-i="h1">Aluminium kitchens and wardrobes that never swell, rot or get <em>termites</em>.</h1>
+  <p class="lede" data-i="sub">Made to measure modular kitchens, wardrobes, lofts, glass cabins and doors by Hafeez Patel, in your choice of colour and finish.</p>
+  <div class="cta">
+   <a class="btn wa waLink" href="https://wa.me/919265100143"><svg class="ico" style="stroke-width:3"><use href="#i-chat"/></svg><span data-i="ctaWa">Get a price on WhatsApp</span></a>
+   <a class="btn ghost" href="#work" data-i="ctaWork">See our work</a>
+  </div>
+  <ul class="chips"><li data-i="c1">Termite proof</li><li data-i="c2">Waterproof</li><li data-i="c3">Made to your measurements</li><li data-i="c4">Any colour, any finish</li></ul>
+ </div>
+ <div class="stage">
+  <div class="frame f1"><img src="kitchen-teal.jpg" alt="L shaped teal aluminium kitchen with black frames" data-ialt="aKitchen"><i></i></div>
+  <div class="frame f2"><img src="wardrobe-teal.jpg" alt="Teal aluminium wardrobe with mirror door and drawers" data-ialt="aWardrobe" style="object-position:30% 50%"><i></i></div>
+  <span class="tag" data-i="tag">Teal matt kitchen, fitted by Hafeez</span>
+ </div>
+</div></section>
+
+<style>
+.svc{background:var(--teal);color:#fff}
+.svc h2,.svc .lede{color:#fff}.svc .lede{opacity:.9}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:34px}
+.card{background:#ffffff14;border:1px solid #ffffff38;border-radius:12px;padding:24px;display:grid;gap:10px;align-content:start}
+.card .ico{color:#fff;width:48px;height:48px}
+.card p{opacity:.92;font-size:16px}
+.also{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.also b{margin-right:6px}
+.also span{background:#0d3f3c40;border:1px solid #ffffff38;padding:6px 14px;border-radius:999px;font-size:15px}
+</style>
+<section class="band svc" id="services"><div class="wrap">
+ <h2 data-i="sH">Everything in aluminium and glass, made for your space</h2>
+ <p class="lede" data-i="sL">Each piece is measured, cut and fitted for your home, office or shop. No ready made sizes.</p>
+ <div class="grid" id="svcGrid"></div>
+ <div class="also"><b data-i="alsoH">We also do</b><span data-i="a1">Sliding windows</span><span data-i="a2">Mosquito nets</span><span data-i="a3">Shower cubicles</span><span data-i="a4">Glass railings</span><span data-i="a5">ACP partitions</span><span data-i="a6">Repairs and glass replacement</span></div>
+</div></section>
+
+<style>
+.why .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 22px}
+.pt .ico{color:var(--tealD)}
+.pt h3{margin:8px 0 6px}.pt p{color:var(--soft);font-size:16px}
+.note{margin-top:22px;font-size:14px;color:var(--soft);border-left:3px solid var(--brass);padding-left:12px}
+@media(max-width:820px){.why .wrap{grid-template-columns:1fr}}
+@media(max-width:460px){.pts{grid-template-columns:1fr}}
+</style>
+<section class="band why"><div class="wrap">
+ <div><h2 data-i="wH">Why aluminium beats plywood in an Indian kitchen</h2>
+ <p class="lede" data-i="wL">Steam, spills, monsoon damp and termites are hard on wooden cabinets. Aluminium frames shrug them off.</p>
+ <p class="note" data-i="wN">Good BWP grade plywood also resists water, but it costs more and still needs care. Ask Hafeez which suits your budget.</p></div>
+ <div class="pts">
+  <div class="pt"><svg class="ico"><use href="#i-bug"/></svg><h3 data-i="p1">No termites</h3><p data-i="p1d">Metal frames give termites and borers nothing to eat.</p></div>
+  <div class="pt"><svg class="ico"><use href="#i-drop"/></svg><h3 data-i="p2">Safe from water and steam</h3><p data-i="p2d">Spills, mopping and pressure cooker steam will not swell it or peel it.</p></div>
+  <div class="pt"><svg class="ico"><use href="#i-wipe"/></svg><h3 data-i="p3">Easy to clean</h3><p data-i="p3d">Oil and dust come off with a damp cloth.</p></div>
+  <div class="pt"><svg class="ico"><use href="#i-years"/></svg><h3 data-i="p4">Lasts for years</h3><p data-i="p4d">Strong, light frames keep their shape, and shutters can be changed or recoloured later.</p></div>
+ </div>
+</div></section>
+
+<style>
+.work{background:var(--card)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:none;color:inherit;font:600 15px "Hind Vadodara","Hind",sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
+.gal button{all:unset;cursor:pointer;display:block;background:var(--frame);padding:8px;border-radius:6px;position:relative}
+.gal button:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.gal img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px;transition:transform .3s}
+.gal button:hover img{transform:scale(1.02)}
+.gal span{display:block;color:#E9F2F0;font-size:15px;font-weight:600;padding:8px 4px 2px}
+.box{position:fixed;inset:0;z-index:50;background:#0b1214ee;display:none;place-items:center;padding:16px}
+.box.on{display:grid}
+.box figure{margin:0;max-width:min(1100px,100%);display:grid;gap:10px}
+.box img{max-width:100%;max-height:78vh;object-fit:contain;border:10px solid var(--frame);border-radius:6px;background:var(--frame)}
+.box figcaption{color:#fff;font-weight:600;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.box .nb{display:flex;gap:8px}
+.box button{min-width:44px;min-height:44px;border-radius:10px;border:2px solid #ffffff66;background:none;color:#fff;font:700 18px sans-serif;cursor:pointer}
+</style>
+<section class="band work" id="work"><div class="wrap">
+ <h2 data-i="gH">Recent work</h2>
+ <p class="lede" data-i="gL">Real jobs fitted by Hafeez and his team. Tap any photo to see it bigger.</p>
+ <div class="filters" id="filters"></div>
+ <div class="gal" id="gal"></div>
+</div></section>
+<div class="box" id="box" role="dialog" aria-modal="true" aria-label="Photo"><figure><img id="boxImg" alt=""><figcaption><span id="boxCap"></span><span class="nb"><button id="bPrev" aria-label="Previous">&#8249;</button><button id="bNext" aria-label="Next">&#8250;</button><button id="bClose" aria-label="Close">&#215;</button></span></figcaption></figure></div>
+
+<style>
+.fin .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,56px);align-items:center}
+.sw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px}
+.sw button{all:unset;cursor:pointer;display:grid;gap:6px;font-size:14px;font-weight:600;text-align:center}
+.sw i{display:block;aspect-ratio:1;border-radius:8px;border:6px solid var(--frame);box-shadow:inset 0 0 0 1px #ffffff30}
+.sw button[aria-pressed=true] i{outline:3px solid var(--brass);outline-offset:3px}
+.sw button:focus-visible i{outline:3px solid var(--brass);outline-offset:3px}
+.finPic{position:relative;aspect-ratio:4/3}
+.finPic .frame{inset:0;width:auto;height:auto}
+.finPic img{transition:opacity .25s}
+@media(max-width:820px){.fin .wrap{grid-template-columns:1fr}}
+@media(max-width:300px){.sw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band fin" id="finishes"><div class="wrap">
+ <div><h2 data-i="fH">Pick your finish</h2>
+ <p class="lede" data-i="fL">These are finishes Hafeez has already fitted in homes and offices. Tap one to see it in a real room.</p>
+ <div class="sw" id="sw"></div></div>
+ <div class="finPic"><div class="frame"><img id="finImg" src="kitchen-teal.jpg" alt=""><i></i></div></div>
+</div></section>
+
+<style>
+.proc{background:var(--frame);color:#E9F2F0}
+.proc .lede{color:#A6B8B4}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:36px;counter-reset:s;border-top:4px solid var(--teal)}
+.step{padding:22px 22px 0 0;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-22px;left:0;width:40px;height:40px;border-radius:8px;background:var(--teal);color:#fff;display:grid;place-items:center;font:800 19px Archivo,sans-serif}
+.step h3{margin:28px 0 8px}.step p{color:#A6B8B4;font-size:16px}
+@media(max-width:820px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}}
+@media(max-width:460px){.steps{grid-template-columns:1fr;border-top:0;border-left:4px solid var(--teal);padding-left:26px;row-gap:28px}.step{padding:0}.step::before{left:-48px;top:0}.step h3{margin-top:6px}}
+</style>
+<section class="band proc" id="process"><div class="wrap">
+ <h2 data-i="prH">How it works</h2>
+ <p class="lede" data-i="prL">From your first message to the last screw, one person looks after the job.</p>
+ <div class="steps">
+  <div class="step"><h3 data-i="s1">Send photos</h3><p data-i="s1d">WhatsApp a few photos of the space and tell us what you want.</p></div>
+  <div class="step"><h3 data-i="s2">Site measurement</h3><p data-i="s2d">Hafeez visits, measures properly and talks through layout and storage.</p></div>
+  <div class="step"><h3 data-i="s3">Choose and get a price</h3><p data-i="s3d">Pick the design, colour, glass and handles, then get a clear price.</p></div>
+  <div class="step"><h3 data-i="s4">Made and fitted</h3><p data-i="s4d">Everything is cut, built and fitted neatly, and the site is left clean.</p></div>
+ </div>
+</div></section>
+
+<style>
+.quote .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,56px);align-items:start}
+form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,30px);display:grid;gap:16px;margin-top:24px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font-family:inherit;font-size:16px;line-height:1.4;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:11px 12px;min-height:48px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--teal);outline:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fineprint{font-size:14px;color:var(--soft)}
+.contact{display:grid;gap:14px;margin-top:24px}
+.ct{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none}
+.ct .ico{color:var(--tealD);flex:none}
+.ct small{display:block;color:var(--soft);font-size:14px}.ct b{font-size:18px;white-space:nowrap}
+@media(max-width:820px){.quote .wrap{grid-template-columns:1fr}}
+@media(max-width:460px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band quote" id="quote"><div class="wrap">
+ <div>
+  <h2 data-i="qH">Get a price on WhatsApp</h2>
+  <p class="lede" data-i="qL">Fill this in and your message opens in WhatsApp, ready to send to Hafeez.</p>
+  <form id="qf">
+   <div class="two"><label><span data-i="fName">Your name</span><input id="qName" autocomplete="name"></label>
+   <label><span data-i="fArea">Your area</span><input id="qArea" autocomplete="address-level2"></label></div>
+   <label><span data-i="fWhat">What do you need?</span><select id="qWhat"></select></label>
+   <label><span data-i="fSize">Rough size</span><input id="qSize" data-iph="fSizeP" placeholder="For example 10 ft by 2 ft"></label>
+   <label><span data-i="fNote">Anything else</span><textarea id="qNote" rows="3" data-iph="fNoteP" placeholder="Colour, glass, handles, when you need it"></textarea></label>
+   <a class="btn wa" id="qSend" href="https://wa.me/919265100143"><svg class="ico" style="stroke-width:3"><use href="#i-chat"/></svg><span data-i="fSend">Open WhatsApp with my details</span></a>
+   <p class="fineprint" data-i="fFine">Nothing is sent until you press send in WhatsApp. You can attach photos there too.</p>
+  </form>
+ </div>
+ <div>
+  <h2 data-i="cH">Talk to Hafeez</h2>
+  <div class="contact">
+   <a class="ct" href="tel:+919265100143"><svg class="ico"><use href="#i-phone"/></svg><span><small data-i="cCall">Call</small><b>+91 92651 00143</b></span></a>
+   <a class="ct waLink" href="https://wa.me/919265100143"><svg class="ico"><use href="#i-chat"/></svg><span><small>WhatsApp</small><b>+91 92651 00143</b></span></a>
+   <a class="ct" href="https://www.instagram.com/its__hafizpatel__/"><svg class="ico"><use href="#i-camera"/></svg><span><small>Instagram</small><b>@its__hafizpatel__</b></span></a>
+   <div class="ct"><svg class="ico"><use href="#i-pin"/></svg><span><small data-i="cWhere">Based in</small><b data-i="cCity">Bharuch, Gujarat</b></span></div>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.foot{background:var(--frame);color:#A6B8B4;padding:28px max(5vw,16px);font-size:14px}
+.foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot b{color:#fff}
+</style>
+<footer class="foot"><div class="wrap"><span><b>Chistiya Glass &amp; Aluminium</b> · Hafeez Patel</span><span data-i="foot">Aluminium and glass work, made to measure</span></div></footer>
+
+<script>
+{
+const WA='919265100143';
+const T={
+en:{},
+gu:{nServices:'સેવાઓ',nWork:'અમારું કામ',nFinish:'ફિનિશ',nProcess:'કામની રીત',
+h1:'એવા એલ્યુમિનિયમ કિચન અને કબાટ જે ક્યારેય ફૂલે નહીં, સડે નહીં કે <em>ઉધઈ</em> લાગે નહીં.',
+sub:'તમારા માપ અને તમારી પસંદના રંગમાં મોડ્યુલર કિચન, કબાટ, માળિયાં, ગ્લાસ કેબિન અને દરવાજા. હાફીઝ પટેલ દ્વારા.',
+ctaWa:'WhatsApp પર ભાવ મેળવો',ctaWork:'અમારું કામ જુઓ',c1:'ઉધઈ પ્રૂફ',c2:'વોટરપ્રૂફ',c3:'તમારા માપ પ્રમાણે',c4:'કોઈ પણ રંગ, કોઈ પણ ફિનિશ',tag:'ટીલ મેટ કિચન, હાફીઝભાઈએ ફિટ કરેલું',
+sH:'એલ્યુમિનિયમ અને ગ્લાસનું બધું કામ, તમારી જગ્યા માટે',sL:'દરેક વસ્તુ તમારા ઘર, ઓફિસ કે દુકાન માટે માપીને, કાપીને ફિટ થાય છે. તૈયાર સાઇઝ નહીં.',
+alsoH:'આ કામ પણ થાય છે',a1:'સ્લાઇડિંગ બારી',a2:'મચ્છર જાળી',a3:'શાવર કેબિન',a4:'ગ્લાસ રેલિંગ',a5:'ACP પાર્ટીશન',a6:'રિપેરિંગ અને કાચ બદલવો',
+wH:'ભારતીય રસોડામાં એલ્યુમિનિયમ પ્લાયવુડ કરતાં કેમ સારું',wL:'વરાળ, પાણી, ચોમાસાનો ભેજ અને ઉધઈ લાકડાના કબાટને બગાડે છે. એલ્યુમિનિયમ ફ્રેમને કંઈ થતું નથી.',wN:'સારું BWP પ્લાયવુડ પણ પાણી સામે ટકે છે, પણ તે મોંઘું છે અને સંભાળ માંગે છે. તમારા બજેટ માટે શું સારું તે હાફીઝભાઈને પૂછો.',
+p1:'ઉધઈ નહીં',p1d:'ધાતુની ફ્રેમમાં ઉધઈ કે કીડાને ખાવા જેવું કંઈ નથી.',p2:'પાણી અને વરાળથી સલામત',p2d:'પાણી ઢોળાય, પોતું થાય કે કૂકરની વરાળ લાગે, ફૂલે કે ઉખડે નહીં.',p3:'સાફ કરવું સહેલું',p3d:'તેલ અને ધૂળ ભીના કપડાથી સાફ થઈ જાય.',p4:'વર્ષો સુધી ચાલે',p4d:'મજબૂત અને હલકી ફ્રેમ આકાર જાળવે, અને શટર પછીથી બદલી કે નવા રંગમાં કરાવી શકાય.',
+gH:'તાજેતરનું કામ',gL:'હાફીઝભાઈ અને તેમની ટીમે ફિટ કરેલું સાચું કામ. મોટું જોવા કોઈ પણ ફોટો ટેપ કરો.',
+fH:'તમારું ફિનિશ પસંદ કરો',fL:'આ ફિનિશ હાફીઝભાઈએ ઘરો અને ઓફિસોમાં લગાવેલા છે. સાચા રૂમમાં જોવા માટે ટેપ કરો.',
+prH:'કામની રીત',prL:'પહેલા મેસેજથી છેલ્લા સ્ક્રૂ સુધી, એક જ વ્યક્તિ કામ સંભાળે છે.',
+s1:'ફોટા મોકલો',s1d:'જગ્યાના થોડા ફોટા WhatsApp કરો અને શું જોઈએ તે કહો.',s2:'સાઇટ પર માપ',s2d:'હાફીઝભાઈ આવીને બરાબર માપ લે છે અને લેઆઉટ અને સ્ટોરેજ વિશે વાત કરે છે.',s3:'પસંદ કરો અને ભાવ જાણો',s3d:'ડિઝાઇન, રંગ, ગ્લાસ અને હેન્ડલ પસંદ કરો, પછી સ્પષ્ટ ભાવ મેળવો.',s4:'બનાવીને ફિટિંગ',s4d:'બધું કાપીને, બનાવીને સરસ રીતે ફિટ થાય છે અને જગ્યા સાફ મૂકાય છે.',
+qH:'WhatsApp પર ભાવ મેળવો',qL:'આ ભરો એટલે તમારો મેસેજ WhatsApp માં ખુલશે, હાફીઝભાઈને મોકલવા તૈયાર.',fName:'તમારું નામ',fArea:'તમારો વિસ્તાર',fWhat:'શું બનાવવું છે?',fSize:'અંદાજે માપ',fSizeP:'જેમ કે 10 ફૂટ બાય 2 ફૂટ',fNote:'બીજી વિગત',fNoteP:'રંગ, ગ્લાસ, હેન્ડલ, ક્યારે જોઈએ',fSend:'મારી વિગત સાથે WhatsApp ખોલો',fFine:'તમે WhatsApp માં મોકલો નહીં ત્યાં સુધી કંઈ જતું નથી. ત્યાં ફોટા પણ જોડી શકો.',
+cH:'હાફીઝભાઈ સાથે વાત કરો',cCall:'ફોન કરો',cWhere:'સ્થળ',cCity:'ભરૂચ, ગુજરાત',foot:'માપ પ્રમાણે એલ્યુમિનિયમ અને ગ્લાસ કામ',all:'બધું',
+aKitchen:'કાળી ફ્રેમ સાથે ટીલ એલ્યુમિનિયમ L કિચન',aWardrobe:'અરીસા અને ડ્રોઅર સાથે ટીલ એલ્યુમિનિયમ કબાટ'},
+hi:{nServices:'सेवाएं',nWork:'हमारा काम',nFinish:'फ़िनिश',nProcess:'काम का तरीका',
+h1:'ऐसे एल्युमिनियम किचन और अलमारी जो कभी फूलें नहीं, सड़ें नहीं, न <em>दीमक</em> लगे।',
+sub:'आपके नाप और आपकी पसंद के रंग में मॉड्यूलर किचन, अलमारी, लॉफ्ट, ग्लास केबिन और दरवाज़े। हाफ़िज़ पटेल द्वारा।',
+ctaWa:'WhatsApp पर दाम जानें',ctaWork:'हमारा काम देखें',c1:'दीमक प्रूफ',c2:'वाटरप्रूफ',c3:'आपके नाप से',c4:'कोई भी रंग, कोई भी फ़िनिश',tag:'टील मैट किचन, हाफ़िज़ भाई का लगाया हुआ',
+sH:'एल्युमिनियम और ग्लास का हर काम, आपकी जगह के लिए',sL:'हर चीज़ आपके घर, ऑफिस या दुकान के लिए नापकर, काटकर फिट होती है। रेडीमेड साइज़ नहीं।',
+alsoH:'यह काम भी होता है',a1:'स्लाइडिंग खिड़की',a2:'मच्छर जाली',a3:'शावर केबिन',a4:'ग्लास रेलिंग',a5:'ACP पार्टीशन',a6:'रिपेयरिंग और कांच बदलना',
+wH:'भारतीय रसोई में एल्युमिनियम प्लाईवुड से बेहतर क्यों',wL:'भाप, पानी, बरसात की नमी और दीमक लकड़ी की कैबिनेट को खराब करते हैं। एल्युमिनियम फ्रेम पर इनका असर नहीं होता।',wN:'अच्छा BWP प्लाईवुड भी पानी झेलता है, पर वह महंगा है और देखभाल मांगता है। आपके बजट के लिए क्या ठीक है, हाफ़िज़ भाई से पूछें।',
+p1:'दीमक नहीं',p1d:'धातु की फ्रेम में दीमक या कीड़ों के खाने लायक कुछ नहीं।',p2:'पानी और भाप से सुरक्षित',p2d:'पानी गिरे, पोछा लगे या कुकर की भाप लगे, न फूलेगा न उखड़ेगा।',p3:'साफ़ करना आसान',p3d:'तेल और धूल गीले कपड़े से साफ़ हो जाती है।',p4:'सालों तक चले',p4d:'मज़बूत और हल्की फ्रेम आकार बनाए रखती है, और शटर बाद में बदले या नए रंग में करवाए जा सकते हैं।',
+gH:'हाल का काम',gL:'हाफ़िज़ भाई और उनकी टीम का लगाया हुआ असली काम। बड़ा देखने के लिए कोई भी फ़ोटो टैप करें।',
+fH:'अपना फ़िनिश चुनें',fL:'ये फ़िनिश हाफ़िज़ भाई घरों और ऑफिसों में लगा चुके हैं। असली कमरे में देखने के लिए टैप करें।',
+prH:'काम का तरीका',prL:'पहले मैसेज से आखिरी पेंच तक, एक ही इंसान काम संभालता है।',
+s1:'फ़ोटो भेजें',s1d:'जगह की कुछ फ़ोटो WhatsApp करें और बताएं क्या चाहिए।',s2:'साइट पर नाप',s2d:'हाफ़िज़ भाई आकर सही नाप लेते हैं और लेआउट व स्टोरेज पर बात करते हैं।',s3:'चुनें और दाम जानें',s3d:'डिज़ाइन, रंग, ग्लास और हैंडल चुनें, फिर साफ़ दाम पाएं।',s4:'बनाकर फ़िटिंग',s4d:'सब कुछ काटकर, बनाकर साफ़ सुथरा फिट होता है और जगह साफ़ छोड़ी जाती है।',
+qH:'WhatsApp पर दाम जानें',qL:'यह भरें और आपका मैसेज WhatsApp में खुलेगा, हाफ़िज़ भाई को भेजने के लिए तैयार।',fName:'आपका नाम',fArea:'आपका इलाका',fWhat:'क्या बनवाना है?',fSize:'अंदाज़न नाप',fSizeP:'जैसे 10 फ़ुट बाय 2 फ़ुट',fNote:'और जानकारी',fNoteP:'रंग, ग्लास, हैंडल, कब चाहिए',fSend:'मेरी जानकारी के साथ WhatsApp खोलें',fFine:'जब तक आप WhatsApp में भेजें नहीं, कुछ नहीं जाता। वहां फ़ोटो भी जोड़ सकते हैं।',
+cH:'हाफ़िज़ भाई से बात करें',cCall:'कॉल करें',cWhere:'जगह',cCity:'भरूच, गुजरात',foot:'नाप के हिसाब से एल्युमिनियम और ग्लास का काम',all:'सब',
+aKitchen:'काली फ्रेम के साथ टील एल्युमिनियम L किचन',aWardrobe:'शीशे और ड्रॉअर के साथ टील एल्युमिनियम अलमारी'}};
+const SV=[
+ {k:'kitchen',i:'i-kitchen',t:['Modular kitchens','મોડ્યુલર કિચન','मॉड्यूलर किचन'],d:['Straight, L, U and parallel layouts, with drawers, shutters and handles you choose.','સીધું, L, U અને પેરેલલ લેઆઉટ, તમારી પસંદના ડ્રોઅર, શટર અને હેન્ડલ સાથે.','सीधा, L, U और पैरेलल लेआउट, आपकी पसंद के ड्रॉअर, शटर और हैंडल के साथ।']},
+ {k:'wardrobe',i:'i-wardrobe',t:['Wardrobes','કબાટ','अलमारी'],d:['Floor to ceiling wardrobes with lofts, mirror doors, drawers and lockers.','છત સુધીના કબાટ, ઉપર માળિયું, અરીસાવાળો દરવાજો, ડ્રોઅર અને લોકર સાથે.','छत तक की अलमारी, ऊपर लॉफ्ट, शीशे वाला दरवाज़ा, ड्रॉअर और लॉकर के साथ।']},
+ {k:'loft',i:'i-loft',t:['Lofts and overhead cabinets','માળિયાં અને ઉપરના કબાટ','लॉफ्ट और ऊपर की कैबिनेट'],d:['Wall cabinets above the counter that use every inch up to the ceiling.','કિચનની ઉપર છત સુધીની દરેક ઇંચ જગ્યાનો ઉપયોગ.','किचन के ऊपर छत तक की हर इंच जगह का इस्तेमाल।']},
+ {k:'cabin',i:'i-cabin',t:['Glass cabins and partitions','ગ્લાસ કેબિન અને પાર્ટીશન','ग्लास केबिन और पार्टीशन'],d:['Slim black frame office cabins, glass doors and ACP partitions for offices and shops.','ઓફિસ અને દુકાન માટે પાતળી કાળી ફ્રેમની ગ્લાસ કેબિન, ગ્લાસ દરવાજા અને ACP પાર્ટીશન.','ऑफिस और दुकान के लिए पतली काली फ्रेम वाले ग्लास केबिन, ग्लास दरवाज़े और ACP पार्टीशन।']},
+ {k:'door',i:'i-door',t:['Aluminium doors','એલ્યુમિનિયમ દરવાજા','एल्युमिनियम दरवाज़े'],d:['Bathroom and utility doors in woodgrain or plain finish, with ventilation on top.','બાથરૂમ અને બીજા રૂમ માટે વુડ ગ્રેન કે સાદા ફિનિશમાં દરવાજા, ઉપર હવા માટે જાળી સાથે.','बाथरूम और दूसरे कमरों के लिए वुड ग्रेन या सादे फ़िनिश में दरवाज़े, ऊपर हवा के लिए जाली के साथ।']},
+ {k:'shop',i:'i-counter',t:['Shop counters and showcases','દુકાનના કાઉન્ટર અને શોકેસ','दुकान के काउंटर और शोकेस'],d:['Glass display counters, showcases and racks built for your shop.','તમારી દુકાન માટે ગ્લાસ ડિસ્પ્લે કાઉન્ટર, શોકેસ અને રેક.','आपकी दुकान के लिए ग्लास डिस्प्ले काउंटर, शोकेस और रैक।']}];
+const CAT=[['all',['All','બધું','सब']],['k',['Kitchens','કિચન','किचन']],['w',['Wardrobes','કબાટ','अलमारी']],['g',['Glass and cabins','ગ્લાસ અને કેબિન','ग्लास और केबिन']],['d',['Doors','દરવાજા','दरवाज़े']]];
+const G=[
+ ['kitchen-teal','k',['L shaped kitchen in teal matt','ટીલ મેટમાં L કિચન','टील मैट में L किचन']],
+ ['kitchen-glass-grey','k',['Smoke glass kitchen with white top','સફેદ ટોપ સાથે સ્મોક ગ્લાસ કિચન','सफ़ेद टॉप के साथ स्मोक ग्लास किचन']],
+ ['overhead-grey','k',['Full height lofts around the chimney','ચીમની આસપાસ છત સુધીનાં માળિયાં','चिमनी के आसपास छत तक के लॉफ्ट']],
+ ['wardrobe-teal','w',['Teal wardrobe wall with mirror and drawers','અરીસા અને ડ્રોઅર સાથે ટીલ કબાટ','शीशे और ड्रॉअर के साथ टील अलमारी']],
+ ['office-cabin','g',['Clear glass office cabin, slim black frame','પાતળી કાળી ફ્રેમની ક્લીયર ગ્લાસ ઓફિસ કેબિન','पतली काली फ्रेम का क्लियर ग्लास ऑफिस केबिन']],
+ ['kitchen-graphite','k',['Graphite gloss L kitchen','ગ્રેફાઇટ ગ્લોસ L કિચન','ग्रेफ़ाइट ग्लॉस L किचन']],
+ ['wardrobe-marble','w',['Marble finish wardrobe with loft','માળિયા સાથે માર્બલ ફિનિશ કબાટ','लॉफ्ट के साथ मार्बल फ़िनिश अलमारी']],
+ ['kitchen-overhead-teal','k',['Frosted aqua overhead cabinets','ફ્રોસ્ટેડ એક્વા ઉપરના કબાટ','फ़्रॉस्टेड एक्वा ऊपर की कैबिनेट']],
+ ['door-wood','d',['Woodgrain bathroom door with vent','જાળી સાથે વુડ ગ્રેન બાથરૂમ દરવાજો','जाली के साथ वुड ग्रेन बाथरूम दरवाज़ा']],
+ ['kitchen-chrome','k',['Straight kitchen with chrome handles','ક્રોમ હેન્ડલ સાથે સીધું કિચન','क्रोम हैंडल के साथ सीधा किचन']],
+ ['wardrobe-grey','w',['Stone grey wardrobe with louvre door','લુવર દરવાજા સાથે સ્ટોન ગ્રે કબાટ','लूवर दरवाज़े के साथ स्टोन ग्रे अलमारी']],
+ ['cabin','g',['Glass cabin with door, during fitting','ફિટિંગ દરમિયાન દરવાજા સાથે ગ્લાસ કેબિન','फ़िटिंग के दौरान दरवाज़े के साथ ग्लास केबिन']],
+ ['kitchen-compact','k',['Compact L kitchen in light grey','આછા ગ્રેમાં નાનું L કિચન','हल्के ग्रे में छोटा L किचन']]];
+const FN=[
+ ['#6FBFB8','kitchen-teal',['Teal matt','ટીલ મેટ','टील मैट']],
+ ['#3B4247','kitchen-graphite',['Graphite gloss','ગ્રેફાઇટ ગ્લોસ','ग्रेफ़ाइट ग्लॉस']],
+ ['linear-gradient(135deg,#5d6870,#9aa5ac)','kitchen-glass-grey',['Smoke glass','સ્મોક ગ્લાસ','स्मोक ग्लास']],
+ ['linear-gradient(135deg,#f4f4f2 40%,#c9c9c9 42%,#f4f4f2 46%)','wardrobe-marble',['White marble','સફેદ માર્બલ','सफ़ेद मार्बल']],
+ ['#AEB7BF','wardrobe-grey',['Stone grey','સ્ટોન ગ્રે','स्टोन ग्रे']],
+ ['repeating-linear-gradient(100deg,#b4521f 0 6px,#c86a2e 6px 11px)','door-wood',['Woodgrain','વુડ ગ્રેન','वुड ग्रेन']],
+ ['#BDE3DE','kitchen-overhead-teal',['Frosted aqua','ફ્રોસ્ટેડ એક્વા','फ़्रॉस्टेड एक्वा']],
+ ['linear-gradient(135deg,#e8f3f6,#c6dde3)','office-cabin',['Clear glass','ક્લીયર ગ્લાસ','क्लियर ग्लास']]];
+const L={en:0,gu:1,hi:2};
+let lang='en',cat='all',fin=0,list=[],cur=0;
+const $=s=>document.querySelector(s);
+const en={};document.querySelectorAll('[data-i]').forEach(e=>en[e.dataset.i]=e.innerHTML);
+document.querySelectorAll('[data-iph]').forEach(e=>en[e.dataset.iph]=e.placeholder);
+document.querySelectorAll('[data-ialt]').forEach(e=>en[e.dataset.ialt]=e.alt);
+const tr=k=>(T[lang][k]??en[k]);
+function renderSvc(){$('#svcGrid').innerHTML=SV.map(s=>`<div class="card"><svg class="ico"><use href="#${s.i}"/></svg><h3>${s.t[L[lang]]}</h3><p>${s.d[L[lang]]}</p></div>`).join('');
+ $('#qWhat').innerHTML=SV.map(s=>`<option>${s.t[L[lang]]}</option>`).join('')+`<option>${tr('alsoH')}</option>`}
+function renderGal(){$('#filters').innerHTML=CAT.map(c=>`<button data-c="${c[0]}" aria-pressed="${c[0]===cat}">${c[1][L[lang]]}</button>`).join('');
+ list=G.filter(g=>cat==='all'||g[1]===cat);
+ $('#gal').innerHTML=list.map((g,n)=>`<button data-n="${n}"><img src="${g[0]}.jpg" alt="${g[2][L[lang]]}"><span>${g[2][L[lang]]}</span></button>`).join('')}
+function renderFin(){$('#sw').innerHTML=FN.map((f,n)=>`<button data-f="${n}" aria-pressed="${n===fin}"><i style="background:${f[0]}"></i>${f[2][L[lang]]}</button>`).join('');
+ const im=$('#finImg');im.alt=FN[fin][2][L[lang]];if(!im.src.endsWith(FN[fin][1]+'.jpg')){im.style.opacity=0;setTimeout(()=>{im.src=''+FN[fin][1]+'.jpg';im.onload=()=>im.style.opacity=1},150)}}
+function setLang(l){lang=l;document.documentElement.lang=l;
+ document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=tr(e.dataset.i));
+ document.querySelectorAll('[data-iph]').forEach(e=>e.placeholder=tr(e.dataset.iph));
+ document.querySelectorAll('[data-ialt]').forEach(e=>e.alt=tr(e.dataset.ialt));
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ const hi={en:'Hello Hafeez, I saw your website and want a price for aluminium work.',gu:'હેલો હાફીઝભાઈ, મેં તમારી વેબસાઇટ જોઈ, મારે એલ્યુમિનિયમ કામનો ભાવ જોઈએ છે.',hi:'हेलो हाफ़िज़ भाई, मैंने आपकी वेबसाइट देखी, मुझे एल्युमिनियम काम का दाम चाहिए।'};
+ document.querySelectorAll('.waLink').forEach(a=>a.href=`https://wa.me/${WA}?text=${encodeURIComponent(hi[l])}`);
+ renderSvc();renderGal();renderFin();upd();try{localStorage.setItem('chLang',l)}catch(e){}}
+function upd(){const v=id=>$('#'+id).value.trim();const lb=k=>tr(k).replace(/<[^>]+>/g,'');
+ const lines=[{en:'Hello Hafeez, I want a price from Chistiya.',gu:'હેલો હાફીઝભાઈ, મારે ચિશ્તિયા પાસેથી ભાવ જોઈએ છે.',hi:'हेलो हाफ़िज़ भाई, मुझे चिश्तिया से दाम चाहिए।'}[lang]];
+ [['fName','qName'],['fArea','qArea'],['fWhat','qWhat'],['fSize','qSize'],['fNote','qNote']].forEach(([k,id])=>{if(v(id))lines.push(lb(k).replace('?','')+': '+v(id))});
+ $('#qSend').href=`https://wa.me/${WA}?text=${encodeURIComponent(lines.join('\n'))}`}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;renderGal()}});
+$('#sw').addEventListener('click',e=>{const b=e.target.closest('button');if(b){fin=+b.dataset.f;renderFin()}});
+$('#qf').addEventListener('input',upd);$('#qf').addEventListener('submit',e=>e.preventDefault());
+const box=$('#box');let last=null;
+function show(n){cur=(n+list.length)%list.length;const g=list[cur];$('#boxImg').src=''+g[0]+'.jpg';$('#boxImg').alt=g[2][L[lang]];$('#boxCap').textContent=g[2][L[lang]]}
+$('#gal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;last=b;show(+b.dataset.n);box.classList.add('on');$('#bClose').focus()});
+const close=()=>{box.classList.remove('on');last&&last.focus()};
+$('#bClose').addEventListener('click',close);$('#bPrev').addEventListener('click',()=>show(cur-1));$('#bNext').addEventListener('click',()=>show(cur+1));
+box.addEventListener('click',e=>{if(e.target===box)close()});
+document.addEventListener('keydown',e=>{if(!box.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+let saved='en';try{saved=localStorage.getItem('chLang')||'en'}catch(e){}
+setLang(T[saved]?saved:'en');
+}
+</script>
+</body>
+</html>
